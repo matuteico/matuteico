@@ -188,14 +188,33 @@ docker exec svveltrobds mysql -uroot -pSlaveDB_V3ltr0_2025! -e "USE test_replica
 ⚠️ Este proceso elimina todos los datos.
 
 ```powershell
+cd C:\ruta\Veltro_infra
+
+# 1. Detener y eliminar todo
 docker-compose down -v
 
+# 2. Eliminar datos
 Remove-Item -Path ".\data" -Recurse -Force -ErrorAction SilentlyContinue
 Remove-Item -Path ".\logs" -Recurse -Force -ErrorAction SilentlyContinue
 
+# 3. Recrear carpetas
+New-Item -ItemType Directory -Force -Path @(
+    "data/db-master","data/db-slave","data/web","data/grafana",
+    "data/prometheus","data/backup","data/fileserver"
+) | Out-Null
+
+# 4. Reconstruir imágenes (opcional)
+docker-compose build --no-cache
+
+# 5. Levantar todo
 docker-compose up -d
 
+# 6. Esperar inicialización
 Start-Sleep -Seconds 90
+
+# 7. Verificar
+docker-compose ps
+docker exec svveltrobds mysql -uroot -pSlaveDB_V3ltr0_2025! -e "SHOW SLAVE STATUS\G" | Select-String "Running"
 ```
 
 ---
