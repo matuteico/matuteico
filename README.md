@@ -265,7 +265,6 @@ ssh-keygen -R "[localhost]:2222"
 Veltro_infra/
 ├── docker-compose.yml
 ├── .env
-├── reset.ps1
 ├── README.md
 ├── config/
 │   ├── db-master/
