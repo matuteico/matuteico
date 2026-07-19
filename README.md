@@ -107,22 +107,6 @@ Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, in
 
 ---
 
-# 📫 Contacto
-
-<p>
-
-<a href="mailto:juanmateolopez@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="www.linkedin.com/in/juan-mateo-lópez-sierra-5b7541309">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
-
----
-
 <p align="center">
 
 > "Siempre aprendiendo, siempre construyendo."
