@@ -37,7 +37,7 @@ Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, in
 ### Frameworks y herramientas
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,docker,git,github,vscode,linux,apache,nginx" />
+<img src="https://skillicons.dev/icons?i=laravel,docker,git,github,vscode,linux,nginx" />
 </p>
 
 ### Sistemas Operativos
@@ -78,9 +78,9 @@ Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, in
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tuusuario&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=matuteico&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuusuario&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matuteico&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -90,7 +90,7 @@ Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, in
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tuusuario&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=matuteico&theme=tokyonight"/>
 
 </p>
 
@@ -100,7 +100,7 @@ Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, in
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tuusuario&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=matuteico&theme=tokyo-night"/>
 
 </p>
 
