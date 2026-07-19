@@ -74,18 +74,6 @@ Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, in
 
 ---
 
-# 📊 Estadísticas
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=matuteico&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matuteico&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
 # 🔥 Racha
 
 <p align="center">
