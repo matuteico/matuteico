@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/tuusuario">
+  <a href="https://github.com/matuteico">
     <img src="https://komarev.com/ghpvc/?username=tuusuario&label=Visitas&color=0e75b6&style=flat" alt="Profile views"/>
   </a>
 </p>
@@ -123,11 +123,11 @@ Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, in
 
 <p>
 
-<a href="mailto:tuemail@gmail.com">
+<a href="mailto:juanmateolopez@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/tu-linkedin">
+<a href="www.linkedin.com/in/juan-mateo-lópez-sierra-5b7541309">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
