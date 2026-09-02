@@ -73,7 +73,7 @@ Entre sus principales funcionalidades se encuentran:
 Durante este año también realicé cursos introductorios relacionados con las principales plataformas Cloud:
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,gcp,oracle" />
+<img src="https://skillicons.dev/icons?i=aws,gcp" />
 </p>
 
 * ☁️ Introducción a **AWS Cloud**
