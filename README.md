@@ -65,7 +65,7 @@ Entre sus principales funcionalidades se encuentran:
 ### 🖥️ Infraestructura & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,debian,windows,docker,apache,nginx,git,github" />
+<img src="https://skillicons.dev/icons?i=linux,debian,windows,docker,nginx,bash,git,github" />
 </p>
 
 ### ☁️ Cloud Computing
