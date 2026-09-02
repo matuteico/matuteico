@@ -50,7 +50,7 @@ Entre sus principales funcionalidades se encuentran:
 
 > Veltro no es solamente una aplicación: también es un proyecto en el que trabajo sobre **arquitectura, redes, servidores, bases de datos, seguridad, despliegue y monitoreo**.
 
-🔗 **[Ver Veltro en GitHub](https://github.com/matuteico/Veltro)**
+🔗 **[Ver Veltro en GitHub](https://github.com/veltro-uy)**
 
 ---
 
@@ -65,7 +65,7 @@ Entre sus principales funcionalidades se encuentran:
 ### 🖥️ Infraestructura & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,debian,windows,docker,apache,nginx,bash,git,github" />
+<img src="https://skillicons.dev/icons?i=linux,debian,windows,docker,apache,nginx,git,github" />
 </p>
 
 ### ☁️ Cloud Computing
@@ -118,7 +118,7 @@ Estoy enfocado en seguir fortaleciendo mis conocimientos en:
   <a href="https://github.com/matuteico">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="www.linkedin.com/in/juan-mateo-lópez-sierra-5b7541309">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
