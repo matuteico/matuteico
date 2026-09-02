@@ -1,114 +1,130 @@
-<h1 align="center">¡Hola! Soy Juan Mateo López</h1>
+<h1 align="center">¡Hola! 👋 Soy Juan Mateo López</h1>
 
-<h3 align="center">
-💻 Estudiante de Ingeniería en Computación | Redes | Desarrollo de Software | Infraestructura
-</h3>
+<p align="center">
+  <strong>Estudiante de Ingeniería en Computación · Desarrollo de Software · Redes e Infraestructura</strong>
+</p>
 
 <p align="center">
   <a href="https://github.com/matuteico">
-    <img src="https://komarev.com/ghpvc/?username=tuusuario&label=Visitas&color=0e75b6&style=flat" alt="Profile views"/>
+    <img src="https://komarev.com/ghpvc/?username=matuteico&label=Visitas&color=0e75b6&style=flat" alt="Visitas al perfil"/>
   </a>
 </p>
 
 ---
 
-## 🚀 Sobre mí
+## 👨‍💻 Sobre mí
 
-Soy un estudiante uruguayo apasionado por la tecnología, el desarrollo de software y la infraestructura de redes.
+Soy estudiante de **Ingeniería en Computación en la Facultad de Ingeniería (FING)**, con formación previa en informática, redes y software.
 
-🎓 **Formación**
+Me interesa especialmente entender cómo se relacionan el **desarrollo de aplicaciones con la infraestructura que las sostiene**, trabajando tanto en el código como en servidores, redes, bases de datos y despliegues.
 
-- ✅ EMT en Informática (aprobado)
-- ✅ CTT en Redes y Software (UTU) — Todos los semestres aprobados, actualmente a la espera de la entrega y defensa del proyecto final.
-- 📚 Estudiante de Ingeniería en Computación — Facultad de Ingeniería (FING)
+Actualmente continúo desarrollando proyectos académicos y personales mientras sigo incorporando nuevas tecnologías y conocimientos de Cloud Computing.
 
-Actualmente me encuentro desarrollando proyectos enfocados en desarrollo web, infraestructura, redes, Docker y automatización.
+### 🎓 Formación
+
+* ✅ **EMT en Informática** — aprobado.
+* ✅ **CTT en Redes y Software (UTU)** — todos los semestres aprobados; actualmente a la espera de entregar el proyecto final.
+* 📚 **Ingeniería en Computación — FING (Udelar)** — cursando primer año.
+
+---
+
+## ⚽ Proyecto principal — Veltro
+
+**Veltro** es un proyecto de gestión de fútbol amateur que estoy desarrollando como parte de mi formación.
+
+La idea es crear una plataforma que permita conectar **jugadores, equipos y ligas**, facilitando la organización y gestión de partidos y competiciones.
+
+Entre sus principales funcionalidades se encuentran:
+
+* 👤 Registro y gestión de jugadores.
+* ⚽ Creación y administración de equipos.
+* 🤝 Invitaciones y gestión de integrantes.
+* 📅 Organización de partidos amistosos.
+* 🏆 Creación e inscripción en ligas.
+* 📊 Fixture, resultados y tablas de posiciones.
+* 🔔 Notificaciones y comunicación de eventos.
+* 🛡️ Panel administrativo y moderación.
+* 🐳 Infraestructura basada en Docker.
+* 📈 Monitoreo de servicios e infraestructura.
+* 🔐 Implementación de medidas de seguridad y autenticación.
+
+> Veltro no es solamente una aplicación: también es un proyecto en el que trabajo sobre **arquitectura, redes, servidores, bases de datos, seguridad, despliegue y monitoreo**.
+
+🔗 **[Ver Veltro en GitHub](https://github.com/matuteico/Veltro)**
 
 ---
 
 ## 🛠️ Tecnologías
 
-### Lenguajes
+### 💻 Desarrollo
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,java,python,js,html,css,bash,mysql" />
+<img src="https://skillicons.dev/icons?i=php,laravel,java,python,js,html,css,mysql" />
 </p>
 
-### Frameworks y herramientas
+### 🖥️ Infraestructura & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,docker,git,github,vscode,linux,nginx" />
+<img src="https://skillicons.dev/icons?i=linux,debian,windows,docker,apache,nginx,bash,git,github" />
 </p>
 
-### Sistemas Operativos
+### ☁️ Cloud Computing
+
+Durante este año también realicé cursos introductorios relacionados con las principales plataformas Cloud:
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,windows,debian,ubuntu" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,oracle" />
 </p>
 
-### Actualmente aprendiendo
+* ☁️ Introducción a **AWS Cloud**
+* ☁️ Introducción a **Google Cloud**
+* ☁️ Introducción a **Oracle Cloud Infrastructure (OCI)**
 
-<p>
-<img src="https://skillicons.dev/icons?i=kubernetes,aws,ansible" />
-</p>
+> Actualmente continúo profundizando mis conocimientos en Cloud Computing y en el uso de estas tecnologías dentro de arquitecturas reales.
 
 ---
 
-# 📂 Proyecto destacado
+## 📚 Actualmente
 
-## ⚽ Veltro
+Estoy enfocado en seguir fortaleciendo mis conocimientos en:
 
-> Plataforma web para la gestión de fútbol amateur.
-
-### Funcionalidades
-
-- Gestión de equipos
-- Gestión de jugadores
-- Creación de ligas
-- Organización de amistosos
-- Notificaciones
-- Panel administrativo
-- Docker
-- Monitoreo
-- Infraestructura con alta disponibilidad
+* 🌐 Redes e infraestructura
+* 💻 Desarrollo de software
+* 🐳 Docker y contenedores
+* ☁️ Cloud Computing
+* 🗄️ Bases de datos
+* 🐧 Linux
+* 🔐 Seguridad
+* ⚙️ Automatización y DevOps
 
 ---
 
-# 🔥 Racha
+## 📊 GitHub
 
 <p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=matuteico&theme=tokyonight"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=matuteico&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matuteico&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
-
----
-
-# 📈 Actividad
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=matuteico&theme=tokyo-night"/>
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=matuteico&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-# 🎯 Intereses
+## 📫 Contacto
 
-- 🌐 Redes
-- ☁️ Cloud Computing
-- 🐳 Docker
-- 🖥️ Linux
-- ⚙️ DevOps
-- 🔒 Ciberseguridad
-- 📊 Bases de datos
-- 💻 Desarrollo Web
+<p>
+  <a href="https://github.com/matuteico">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-
-> "Siempre aprendiendo, siempre construyendo."
-
+  <i>Siempre aprendiendo, siempre construyendo.</i> 🚀
 </p>
