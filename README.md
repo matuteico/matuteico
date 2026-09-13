@@ -14,9 +14,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de **Ingeniería en Computación en la Facultad de Ingeniería (FING)**, con formación previa en informática, redes y software.
-
-Me interesa especialmente entender cómo se relacionan el **desarrollo de aplicaciones con la infraestructura que las sostiene**, trabajando tanto en el código como en servidores, redes, bases de datos y despliegues.
+Soy estudiante de **Ingeniería en Computación en la Facultad de Ingeniería (FING)**, me interesa especialmente entender cómo se relacionan el **desarrollo de aplicaciones con la infraestructura que las sostiene**, trabajando tanto en el código como en servidores, redes, bases de datos y despliegues.
 
 Actualmente continúo desarrollando proyectos académicos y personales mientras sigo incorporando nuevas tecnologías y conocimientos de Cloud Computing.
 
