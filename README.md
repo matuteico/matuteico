@@ -20,9 +20,9 @@ Actualmente continúo desarrollando proyectos académicos y personales mientras 
 
 ### 🎓 Formación
 
-* ✅ **EMT en Informática (Bachillerato tecnológico en UTU)** — aprobado.
-* ✅ **CTT en Redes y Software (Tecnicatura en UTU)** — aprobado.
-* 📚 **Ingeniería en Computación — FING (Udelar)** — cursando primer año.
+* ✅ **EMT en Informática (Bachillerato tecnológico en UTU)** — Aprobado.
+* ✅ **CTT en Redes y Software (Tecnicatura en UTU)** — Aprobado.
+* 📚 **Ingeniería en Computación — FING (Udelar)** - Cursando actualmente.
 
 ---
 
